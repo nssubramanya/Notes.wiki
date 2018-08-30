@@ -2,6 +2,6 @@
 ## Notes
 ## Bookmarks
 ### Scrum
-Scrum Alliance: (https://www.scrumalliance.org/)
+Scrum Alliance: [https://www.scrumalliance.org/]
 
 
